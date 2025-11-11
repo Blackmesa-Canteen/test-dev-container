@@ -11,7 +11,11 @@ ENV DB_USER=postgres
 ENV DB_PASSWORD=postgres
 
 # Install basic dev tools
-RUN apt add --no-cache git bash postgresql-client
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git \
+    bash \
+    postgresql-client \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /home/node
 
