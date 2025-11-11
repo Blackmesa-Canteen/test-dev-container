@@ -11,7 +11,7 @@ ENV DB_USER=postgres
 ENV DB_PASSWORD=postgres
 
 # Install basic dev tools
-RUN apk add --no-cache git bash postgresql-client
+RUN apt add --no-cache git bash postgresql-client
 
 WORKDIR /home/node
 
