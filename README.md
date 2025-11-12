@@ -10,11 +10,6 @@ A simple CRUD RESTful API for managing books, built with Express, TypeScript, an
 - CRUD operations for books
 - Hot-reloading with ts-node-dev
 
-## Prerequisites
-
-- Docker and Docker Compose
-- VS Code with Remote - Containers extension (optional but recommended)
-
 ## Getting Started
 
 ### Option 1: Using VS Code Dev Container
@@ -22,7 +17,7 @@ A simple CRUD RESTful API for managing books, built with Express, TypeScript, an
 1. Open the project in VS Code
 2. Press `F1` and select "Dev Containers: Reopen in Container"
 3. Wait for the container to build and start
-4. The API will be available at `http://localhost:3000`
+4. Now you can connect to devcontainer with your IDE
 
 ### Option 2: Using Docker Compose Directly
 
@@ -31,7 +26,6 @@ A simple CRUD RESTful API for managing books, built with Express, TypeScript, an
    ```bash
    docker-compose up -d
    ```
-3. The API will be available at `http://localhost:3000`
 
 ## API Endpoints
 
@@ -110,8 +104,10 @@ The project uses `ts-node-dev` for hot-reloading. Any changes to TypeScript file
 
 ```
 book-api/
-├── .devcontainer/
-│   └── devcontainer.json
+├── .devcontainer/  
+    ├── docker-compose.yml
+    ├── Dockerfile
+    └── devcontainer.json
 ├── db/
 │   └── init.sql
 ├── scripts/
@@ -125,8 +121,6 @@ book-api/
 │   │   └── book.service.ts
 │   ├── db.ts
 │   └── index.ts
-├── docker-compose.yml
-├── Dockerfile
 ├── package.json
 └── tsconfig.json
 ```
