@@ -26,5 +26,3 @@ USER node
 RUN corepack use pnpm@latest && pnpm setup
 
 RUN pnpm install
-
-USER root
